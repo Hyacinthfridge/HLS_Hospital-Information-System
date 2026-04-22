@@ -1,0 +1,10 @@
+﻿#pragma once
+#include "department.h"
+#include "doctor.h"
+#include "patient.h"
+#include "drug.h"
+#include "ward.h"
+/// <summary>
+/// 从TXT文件导入基础数据（科室、医生、患者、药品、病房）
+/// </summary>
+void ImportBaseDataFromTXT(void);
